@@ -1,0 +1,10 @@
+name = "whatsapp-bot-bun"
+entry = "src/index.js"
+
+[install]
+# Pasang dependency tanpa versi fix
+exact = false
+production = false
+
+[test]
+preload = "./test/setup.ts"
